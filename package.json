@@ -2,7 +2,14 @@
   "name": "@negentropy/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "prepare": "husky",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx,.mjs,.cjs",
+    "lint:fix": "eslint . --ext .ts,.tsx,.js,.jsx,.mjs,.cjs --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "commitlint": "commitlint --from=HEAD~1 --to=HEAD --verbose"
+  },
   "private": true,
   "dependencies": {
     "primeicons": "^7.0.0",
@@ -14,6 +21,8 @@
   "devDependencies": {
     "@babel/core": "^7.14.5",
     "@babel/preset-react": "^7.14.5",
+    "@commitlint/cli": "^20.4.3",
+    "@commitlint/config-conventional": "^20.4.3",
     "@eslint/js": "^9.8.0",
     "@nx/devkit": "22.5.2",
     "@nx/eslint": "22.5.2",
@@ -46,8 +55,10 @@
     "eslint-plugin-playwright": "^1.6.2",
     "eslint-plugin-react": "7.35.0",
     "eslint-plugin-react-hooks": "5.0.0",
+    "husky": "^9.1.7",
     "jiti": "2.4.2",
     "jsdom": "~22.1.0",
+    "lint-staged": "^16.3.2",
     "nx": "22.5.2",
     "prettier": "~3.6.2",
     "tslib": "^2.3.0",
@@ -60,5 +71,14 @@
   "workspaces": [
     "apps/*",
     "libs/*/*"
-  ]
+  ],
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,mts,cts}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md,css,scss,html,yml,yaml}": [
+      "prettier --write"
+    ]
+  }
 }
