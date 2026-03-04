@@ -1,1 +1,68 @@
+@import 'primereact/resources/themes/mdc-light-indigo/theme.css';
+@import 'primereact/resources/primereact.min.css';
+@import 'primeicons/primeicons.css';
+
 /* You can add global styles to this file, and also import other style files */
+
+html,
+body,
+#root {
+	margin: 0;
+	min-height: 100%;
+	font-family: var(--font-family);
+}
+
+.app-shell {
+	display: grid;
+	grid-template-columns: 240px 1fr;
+	min-height: 100vh;
+}
+
+.app-sidebar {
+	border-right: 1px solid var(--surface-border);
+	background: var(--surface-ground);
+	padding: 1rem;
+}
+
+.app-sidebar h2 {
+	margin-top: 0;
+}
+
+.app-sidebar-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.app-sidebar-nav a {
+	text-decoration: none;
+	color: var(--text-color);
+}
+
+.app-main {
+	display: flex;
+	flex-direction: column;
+}
+
+.app-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	border-bottom: 1px solid var(--surface-border);
+	padding: 0.75rem 1rem;
+}
+
+.app-header h1 {
+	margin: 0;
+	font-size: 1.25rem;
+}
+
+.app-header-actions {
+	display: flex;
+	align-items: center;
+	gap: 0.25rem;
+}
+
+.app-content {
+	padding: 1rem;
+}
