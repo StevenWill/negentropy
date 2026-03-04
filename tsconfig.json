@@ -1,0 +1,55 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/negentropy-e2e"
+    },
+    {
+      "path": "./apps/negentropy"
+    },
+    {
+      "path": "./libs/auth/feature"
+    },
+    {
+      "path": "./libs/auth/data-access"
+    },
+    {
+      "path": "./libs/auth/ui"
+    },
+    {
+      "path": "./libs/user-profile/feature"
+    },
+    {
+      "path": "./libs/user-profile/data-access"
+    },
+    {
+      "path": "./libs/user-profile/ui"
+    },
+    {
+      "path": "./libs/investments/feature"
+    },
+    {
+      "path": "./libs/investments/data-access"
+    },
+    {
+      "path": "./libs/investments/ui"
+    },
+    {
+      "path": "./libs/settings/feature"
+    },
+    {
+      "path": "./libs/settings/data-access"
+    },
+    {
+      "path": "./libs/settings/ui"
+    },
+    {
+      "path": "./libs/shared/ui"
+    },
+    {
+      "path": "./libs/shared/util"
+    }
+  ]
+}
