@@ -1,11 +1,10 @@
-import styles from './user-profile-feature.module.css';
+import { userProfileService } from '@negentropy/user-profile-data-access';
+import { UserProfileUi } from '@negentropy/user-profile-ui';
 
 export function UserProfileFeature() {
-  return (
-    <div className={styles['container']}>
-      <h1>Welcome to UserProfileFeature!</h1>
-    </div>
-  );
+  const profile = userProfileService.getProfile();
+
+  return <UserProfileUi profile={profile} />;
 }
 
 export default UserProfileFeature;

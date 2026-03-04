@@ -12,6 +12,7 @@ export function App() {
         <nav role="navigation" className="app-sidebar-nav">
           <Link to="/">Dashboard</Link>
           <Link to="/investments">Investments</Link>
+          <Link to="/profile">Profile</Link>
         </nav>
       </aside>
 
@@ -21,7 +22,9 @@ export function App() {
           <div className="app-header-actions">
             <Button icon="pi pi-calendar" rounded text aria-label="Calendar" />
             <Button icon="pi pi-envelope" rounded text aria-label="Messages" />
-            <Button icon="pi pi-user" rounded text aria-label="Profile" />
+            <Link to="/profile" aria-label="Profile">
+              <Button icon="pi pi-user" rounded text aria-label="Profile" />
+            </Link>
           </div>
         </header>
 
