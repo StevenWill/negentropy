@@ -1,1 +1,2 @@
-export * from './lib/investments-data-access';
+export * from './lib/investment.model';
+export * from './lib/investments.service';

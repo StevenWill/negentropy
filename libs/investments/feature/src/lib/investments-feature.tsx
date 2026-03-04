@@ -1,11 +1,10 @@
-import styles from './investments-feature.module.css';
+import { investmentsService } from '@negentropy/investments-data-access';
+import { InvestmentsUi } from '@negentropy/investments-ui';
 
 export function InvestmentsFeature() {
-  return (
-    <div className={styles['container']}>
-      <h1>Welcome to InvestmentsFeature!</h1>
-    </div>
-  );
+  const investments = investmentsService.getAll();
+
+  return <InvestmentsUi investments={investments} />;
 }
 
 export default InvestmentsFeature;

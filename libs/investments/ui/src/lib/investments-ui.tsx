@@ -1,10 +1,31 @@
-import styles from './investments-ui.module.css';
+import { Column } from 'primereact/column';
+import { DataTable } from 'primereact/datatable';
 
-export function InvestmentsUi() {
+export interface InvestmentRow {
+  id: string;
+  name: string;
+  value: number;
+}
+
+export interface InvestmentsUiProps {
+  investments: InvestmentRow[];
+}
+
+export function InvestmentsUi({ investments }: InvestmentsUiProps) {
   return (
-    <div className={styles['container']}>
-      <h1>Welcome to InvestmentsUi!</h1>
-    </div>
+    <DataTable value={investments} dataKey="id" stripedRows>
+      <Column field="name" header="Investment" />
+      <Column
+        field="value"
+        header="Value"
+        body={(investment: InvestmentRow) =>
+          investment.value.toLocaleString('en-US', {
+            style: 'currency',
+            currency: 'USD',
+          })
+        }
+      />
+    </DataTable>
   );
 }
 

@@ -1,5 +1,11 @@
 {
   "name": "@negentropy/negentropy",
   "version": "0.0.1",
-  "private": true
+  "private": true,
+  "nx": {
+    "tags": [
+      "scope:app",
+      "type:app"
+    ]
+  }
 }

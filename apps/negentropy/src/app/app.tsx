@@ -11,6 +11,7 @@ export function App() {
         <h2>Negentropy</h2>
         <nav role="navigation" className="app-sidebar-nav">
           <Link to="/">Dashboard</Link>
+          <Link to="/investments">Investments</Link>
         </nav>
       </aside>
 
